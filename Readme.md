@@ -1,6 +1,6 @@
-# Личный проект «projectTitle» 
+# Личный проект «sedona-adaptive»
 
-* Студент: [userName](userProfile).
+* Студент: Maria Naumova.
 * Наставник: `Неизвестно`.
 
 ---
